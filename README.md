@@ -13,7 +13,7 @@ It uses a **stacked ensemble machine learning model** (Random Forest, XGBoost, L
 ## 🌐 Live Demo (Deployed App)
 
 👉 **Try the app here:**  
-**https://your-streamlit-link-here.streamlit.app**
+**https://bx6qzrmvjdanjuroh9mnmt.streamlit.app/**
 
 > Replace the link above with your actual deployed URL.
 
@@ -77,25 +77,25 @@ house-price-streamlit/
 ```bash
 git clone https://github.com/yourusername/house-price-streamlit.git
 cd house-price-streamlit
-2️⃣ Install dependencies
+```
+#### 2️⃣ Install dependencies
+``` bash
 pip install -r requirements.txt
-
-3️⃣ Run the app
+``` 
+### 3️⃣ Run the app
+```bash
 streamlit run app.py
+```
 
-🧠 Model Information
+## 🧠 Model Information
 
 The model is trained using:
 
-Random Forest
-
-XGBoost
-
-LightGBM
-
-Ridge Regression
-
-CatBoost
+- Random Forest
+- XGBoost
+- LightGBM
+- Ridge Regression
+- CatBoost
 
 A custom stacking + weighted blending technique is used to achieve high accuracy on real estate pricing.
 
