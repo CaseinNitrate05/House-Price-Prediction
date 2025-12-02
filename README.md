@@ -15,8 +15,6 @@ It uses a **stacked ensemble machine learning model** (Random Forest, XGBoost, L
 👉 **Try the app here:**  
 **https://bx6qzrmvjdanjuroh9mnmt.streamlit.app/**
 
-> Replace the link above with your actual deployed URL.
-
 ---
 
 ## 🚀 Features
