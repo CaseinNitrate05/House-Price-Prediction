@@ -63,8 +63,11 @@ Designed using Streamlit, Folium, and custom headings for readability.
 
 house-price-streamlit/
 │
+
 ├── app.py # Streamlit app
+
 ├── house_price_bundle.joblib # ML model bundle (tracked with Git LFS)
+
 └── requirements.txt # Dependencies
 
 ---
