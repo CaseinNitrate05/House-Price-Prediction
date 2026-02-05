@@ -61,7 +61,10 @@ Designed using Streamlit, Folium, and custom headings for readability.
 
 ## 📁 Project Structure
 
-house-price-streamlit/
+house-price-streamlit
+
+/
+
 │
 
 ├── app.py # Streamlit app
